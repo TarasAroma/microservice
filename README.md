@@ -17,7 +17,7 @@ POSTGRES_PASSWORD=DB_PASSWORD<br>
 JWT_SECRET=YOURGENTOKEN<br>
 INTERNAL_TOKEN=SECRET_TOKEN<br>
 
-в CMD в папці microservice
+в CMD в папці microservice впишіть <br>
 docker-compose up -d
 
 Тестування за допогою Postman 
