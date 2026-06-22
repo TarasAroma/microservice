@@ -11,11 +11,11 @@ cd microservice
 
 ## Відредагуйте .env зі своїми значеннями:
 
-POSTGRES_URL=DB_URL (Example: jdbc:postgresql://postgres:5432/postgres)/
-POSTGRES_USER=YOUR_DB/
-POSTGRES_PASSWORD=DB_PASSWORD/
-JWT_SECRET=YOURGENTOKEN/
-INTERNAL_TOKEN=SECRET_TOKEN/
+POSTGRES_URL=DB_URL (Example: jdbc:postgresql://postgres:5432/postgres)<br>
+POSTGRES_USER=YOUR_DB<br>
+POSTGRES_PASSWORD=DB_PASSWORD<br>
+JWT_SECRET=YOURGENTOKEN<br>
+INTERNAL_TOKEN=SECRET_TOKEN<br>
 
 в CMD в папці microservice
 docker-compose up -d
